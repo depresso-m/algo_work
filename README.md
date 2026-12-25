@@ -170,3 +170,6 @@ java -jar "Heroes Battle-1.0.0.jar"
 - `heroes_student_task/libs/heroes_task_lib-1.0-SNAPSHOT.jar`
 
 Для тестов в Gradle-проекте подключён JUnit (в корневом `build.gradle.kts`).
+
+## Итог
+Вроде всё готово: 4 алгоритма реализованы, 13 тестов проходят (`.\gradlew.bat test`), JAR собран и уже лежит в `heroes/jars/obf.jar` вместо старого. Сложность каждого метода посчитана выше, всё в пределах требований.
